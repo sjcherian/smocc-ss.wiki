@@ -10,7 +10,7 @@ The child who was born from the parents biologically is born again from the
 Mother, i.e. the Holy Church through the womb of baptismal font, a the child of
 God.<BR>
 2. Adoption<BR>
-The one who is baptisised is becomes the son/daughter of God by adoption .
+The one who is baptized is becomes the son/daughter of God by adoption .
 He/she has the freedom to say ‘Abba, Father’. (Romans 8:15).<BR>
 3. Spiritual gift<BR>
 The Mooron administered to us after baptism transforms each of us to become
