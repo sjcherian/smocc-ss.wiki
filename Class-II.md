@@ -1,29 +1,29 @@
-Place Holder:
+Place Holder: 
 
-Text Book Topic:
+<b>Text Book Topic:</b><BR>
 *[Please Fill]
+<BR><BR>
+<b>Bible Reference:</b><BR>
+*1[Please Fill]<BR>
+*2[Please Fill]<BR>
+*3[Please Fill]<BR>
 
-Bible Reference:
-*1[Please Fill]
-*2[Please Fill]
-*3[Please Fill]
+<b>External Reference Material:</B><BR>
+Videos:<BR>
+* 1[Please Fill]
+<BR>
+<BR?
 
-External Reference Material:
-Videos:
+<b>Websites:</b><BR>
+*[Please Fill]<BR>
+*[Please Fill]<BR>
+<BR><BR>
+<b>Activities:</b><BR>
+*[Please Fill]<BR>
+*[Please Fill]<BR>
 
-1[Please Fill]
-
-
-Websites:
-*[Please Fill]
-*[Please Fill]
-
-
-Activities:
-*[Please Fill]
-*[Please Fill]
-Important Topics:
-*[Please Fill]
-*[Please Fill]
-*[Please Fill]
-*[Please Fill]
+<b>Important Topics:</b><BR>
+*[Please Fill]<BR>
+*[Please Fill]<BR>
+*[Please Fill]<BR>
+*[Please Fill]<BR>
