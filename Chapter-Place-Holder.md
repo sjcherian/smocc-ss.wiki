@@ -10,10 +10,9 @@ Place Holder:
 
 <b>External Reference Material:</B><BR>
 Videos:<BR>
-* 1[Please Fill]
+*[Please Fill]<BR>
+*[Please Fill]<BR>
 <BR>
-<BR?
-
 <b>Websites:</b><BR>
 *[Please Fill]<BR>
 *[Please Fill]<BR>
