@@ -1,4 +1,27 @@
 Text Book Topic:<BR>
+
+<b>Graces Received during Baptism:</b><BR>
+1. Rebirth<BR>
+The child who was born from the parents biologically is born again from the
+Mother, i.e. the Holy Church through the womb of baptismal font, a the child of
+God.<BR>
+2. Adoption<BR>
+The one who is baptisised is becomes the son/daughter of God by adoption .
+He/she has the freedom to say ‘Abba, Father’. (Romans 8:15).<BR>
+3. Spiritual gift<BR>
+The Mooron administered to us after baptism transforms each of us to become
+the temple of the Holy Spirit. We ‘put on’ the Holy Spirit.
+4. Redemption from sin<BR>
+Anyone born in to this world inherits the ‘Academic Sin.’ Through baptism he is
+redeemed from Satan and sin. ‘Therefore if any man be in Christ, he is a new creature:
+old things are passed away...’ (1 Corinthians 5:17).<BR>
+5. Eternal Life<BR>
+The person who has received baptism acquires the virtues of the Holy Spirit by
+being anointed with Holy Mooron and becomes part of the Body and blood of the
+Lord through the Holy Qurbana. He is enabled to the eternal life promised by the
+Lord (John 6: 56-58).<BR>
+<BR>
+
 Service of Baptism:<BR>
 1. Preparation for baptism<BR>
 The parents and the God father of the infant to be baptisized have to undertake
@@ -21,7 +44,7 @@ the faithful repeats Nicean Creed.<BR>
 6. Act of sealing<BR>
 The baptizand in sealed three times on the forehead in the Name of the Holy
 Trinity; first without oil, second with the blessed oil, and third with the Holy Chrism.<BR>
-7. Washing the consecrated water<BR>
+7. Washing with consecrated water<BR>
 Water is poured into the baptismal font, and after prayers and the blessing of
 water, Holy Mooron is poured into it. Then the batizand is wailed or sprinkled with
 the consecrated water, which symbolized the water in river Jordan, in which Jesus
@@ -37,7 +60,6 @@ in you…’ (John 15:4) could be recalled here.<BR>
 The service is concluded by giving advice about the grooming of the baptisized
 person. The priest prescribes the duties of the God father as well. The baptisized
 person becomes part of the Church and the brother/sister of Jesus Christ.
-
 
 External Reference Material<BR>:
 Videos:<BR>
