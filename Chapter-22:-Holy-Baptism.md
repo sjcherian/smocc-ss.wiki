@@ -61,6 +61,11 @@ The service is concluded by giving advice about the grooming of the baptisized
 person. The priest prescribes the duties of the God father as well. The baptisized
 person becomes part of the Church and the brother/sister of Jesus Christ.
 
+<BR>
+<B>Bible Reference:</b><BR>
+‘Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee…’ (Jeremiah 1:5).<BR>
+
+<HR>
 External Reference Material<BR>:
 Videos:<BR>
 <a href="https://www.youtube.com/watch?v=AtdGMdsJVJI&list=PLceh7Bcyp7lyRcGtKrZndvx-rOi3dw1WI&index=2&t=0s">
