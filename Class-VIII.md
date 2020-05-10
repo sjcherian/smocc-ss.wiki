@@ -30,3 +30,6 @@ Chapter 27:<BR>
 Chapter 28:<BR>
 Chapter 29:<BR>
 Chapter 30:<BR>
+<BR>
+*Half Yearly Question Papers<BR>
+*Annual Exam Question Papers <BR>
