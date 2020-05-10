@@ -14,7 +14,7 @@ the temple of the Holy Spirit. We ‘put on’ the Holy Spirit.
 4. Redemption from sin<BR>
 Anyone born in to this world inherits the ‘Academic Sin.’ Through baptism he is
 redeemed from Satan and sin. ‘Therefore if any man be in Christ, he is a new creature:
-old things are passed away...’ (1 Corinthians 5:17).<BR>
+old things are passed away...’ (1 Corinthians 5:17 <<NOT A VALID REFERENCE>>).<BR>
 5. Eternal Life<BR>
 The person who has received baptism acquires the virtues of the Holy Spirit by
 being anointed with Holy Mooron and becomes part of the Body and blood of the
@@ -63,7 +63,11 @@ person becomes part of the Church and the brother/sister of Jesus Christ.
 
 <BR>
 <B>Bible Reference:</b><BR>
-‘Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee…’ (Jeremiah 1:5).<BR>
+* ‘Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee…’ (Jeremiah 1:5).<BR><BR>
+* Romans 8:15 New Revised Standard Version (NRSV)<BR>
+* 15 For you did not receive a spirit of slavery to fall back into fear, but you have received a spirit of adoption. When we cry, “Abba![a] Father!”<BR><BR>
+* John 15:4 New Revised Standard Version (NRSV)<BR>
+* 4 Abide in me as I abide in you. Just as the branch cannot bear fruit by itself unless it abides in the vine, neither can you unless you abide in me.
 
 <HR>
 External Reference Material<BR>:
