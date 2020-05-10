@@ -67,7 +67,6 @@ person becomes part of the Church and the brother/sister of Jesus Christ.
 
 <BR>
 <B>Bible Reference:</b><BR>
-
 * Jeremiah 1:5 New Revised Standard Version (NRSV)<BR>
 5 “Before I formed you in the womb I knew you,
 and before you were born I consecrated you;
@@ -81,26 +80,24 @@ I appointed you a prophet to the nations.”<BR><BR>
 * John 15:4 New Revised Standard Version (NRSV)<BR>
 4 Abide in me as I abide in you. Just as the branch cannot bear fruit by itself unless it abides in the vine, neither can you unless you abide in me.
 
-<HR>
+<BR><BR>
 External Reference Material:<BR>
 Videos:<BR>
 *<a href="https://www.youtube.com/watch?v=AtdGMdsJVJI&list=PLceh7Bcyp7lyRcGtKrZndvx-rOi3dw1WI&index=2&t=0s">
 Baptism Service Blessed By HG. DR. YUHANON MAR DIASCOROS (Youtube)</a>
-
-<BR>
+<BR><BR>
 Websites:<BR>
 *
-
-<BR>
+<BR><BR>
 Activities:<BR>
 *Find out the name of the Priest or Bishop that blessed your baptism, The Church where it was conducted, Your God Father and who all were present
 *Find the date of your baptism and calculate how many days old were you when you were baptized
 
-<BR>
+<BR><BR>
 Important Topics:<BR>
-1. What are the graces received during Holy Baptism ?
-1. What is the first Sacrament we receive ?
-1. What other sacraments do we receive during Holy Baptism ? 
-1. What sacraments can we receive many times Vs only once ?
-1. What are the steps in the Sacrament of Holy Baptism ?
+* What are the graces received during Holy Baptism ?
+* What is the first Sacrament we receive ?
+* What other sacraments do we receive during Holy Baptism ? 
+* What sacraments can we receive many times Vs only once ?
+* What are the steps in the Sacrament of Holy Baptism ?
 
