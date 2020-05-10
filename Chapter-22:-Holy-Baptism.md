@@ -83,9 +83,9 @@ I appointed you a prophet to the nations.”<BR><BR>
 *Matthew 28:19 New Revised Standard Version (NRSV)<BR>
 19 Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, <BR><BR>
 * Romans 8:15 New Revised Standard Version (NRSV)<BR>
-15 For you did not receive a spirit of slavery to fall back into fear, but you have received a spirit of adoption. When we cry, “Abba![a] Father!”<BR><BR>
+15 For you did not receive a spirit of slavery to fall back into fear, but you have received a spirit of adoption. When we cry, “Abba! Father!”<BR><BR>
 * John 6:56-59New Revised Standard Version (NRSV)<BR>
-56 Those who eat my flesh and drink my blood abide in me, and I in them. 57 Just as the living Father sent me, and I live because of the Father, so whoever eats me will live because of me. 58 This is the bread that came down from heaven, not like that which your ancestors ate, and they died. But the one who eats this bread will live forever.”
+56 Those who eat my flesh and drink my blood abide in me, and I in them. 57 Just as the living Father sent me, and I live because of the Father, so whoever eats me will live because of me. 58 This is the bread that came down from heaven, not like that which your ancestors ate, and they died. But the one who eats this bread will live forever.”<BR>
 * John 15:4 New Revised Standard Version (NRSV)<BR>
 4 Abide in me as I abide in you. Just as the branch cannot bear fruit by itself unless it abides in the vine, neither can you unless you abide in me.
 
@@ -96,17 +96,20 @@ Videos:<BR>
 Baptism Service Blessed By HG. DR. YUHANON MAR DIASCOROS (Youtube)</a>
 <BR><BR>
 Websites:<BR>
-*
+*To Be added
 <BR><BR>
-Activities:<BR>
+<b>Activities:</b><BR>
+*Find your Christian Name given/used at Baptism
 *Find out the name of the Priest or Bishop that blessed your baptism, The Church where it was conducted, Your God Father and who all were present
 *Find the date of your baptism and calculate how many days old were you when you were baptized
+*Find your Christian Name given/used at Baptism
 
 <BR><BR>
-Important Topics:<BR>
+<b>Important Topics:</b><BR>
 * What are the graces received during Holy Baptism ?
 * What is the first Sacrament we receive ?
 * What other sacraments do we receive during Holy Baptism ? 
 * What sacraments can we receive many times Vs only once ?
+* What is the last Sacrament we receive ?
 * What are the steps in the Sacrament of Holy Baptism ?
 
