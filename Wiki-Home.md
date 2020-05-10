@@ -1,10 +1,10 @@
 Welcome to the OSSAE-OKR Wiki!
 Reference Material for Classes Are Organized as follows: <BR>
 * Angels<BR>
-* Class I<BR>
-* Class II<BR>
-* Class III<BR>
-* Class IV<BR>
+* [Class I](https://github.com/sjcherian/ossae-okr/wiki/Class-I)<BR>
+* [Class II](https://github.com/sjcherian/ossae-okr/wiki/Class-II)<BR>
+* [Class III](https://github.com/sjcherian/ossae-okr/wiki/Class-III)<BR>
+* [Class IV](https://github.com/sjcherian/ossae-okr/wiki/Class-IV)<BR>
 * Class V<BR>
 * Class VI<BR>
 * Class VII<BR>
