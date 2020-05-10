@@ -19,10 +19,10 @@ Chapter 16:<BR>
 Chapter 17:<BR>
 Chapter 18:<BR>
 Chapter 19:<BR>
-Chapter 20:<BR>
+Chapter 20:[Prototypes of the Holy Qurbana in the Old Testament]<BR>
 Chapter 21:<BR>
-Chapter 22: [Holy Baptism](https://github.com/sjcherian/ossae-okr/wiki/Class-VIII-Chapter-22:-Holy-Baptism)<BR>
-Chapter 23:<BR>
+Chapter 22:[Holy Baptism](https://github.com/sjcherian/ossae-okr/wiki/Class-VIII-Chapter-22:-Holy-Baptism)<BR>
+Chapter 23:[Baptism of Infants]<BR>
 Chapter 24:<BR>
 Chapter 25:<BR>
 Chapter 26:<BR>
