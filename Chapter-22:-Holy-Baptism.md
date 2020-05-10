@@ -63,11 +63,14 @@ person becomes part of the Church and the brother/sister of Jesus Christ.
 
 <BR>
 <B>Bible Reference:</b><BR>
-* ‘Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee…’ (Jeremiah 1:5).<BR><BR>
+* Jeremiah 1:5 New Revised Standard Version (NRSV)<BR>
+5 “Before I formed you in the womb I knew you,
+and before you were born I consecrated you;
+I appointed you a prophet to the nations.”<BR><BR>
 * Romans 8:15 New Revised Standard Version (NRSV)<BR>
-* 15 For you did not receive a spirit of slavery to fall back into fear, but you have received a spirit of adoption. When we cry, “Abba![a] Father!”<BR><BR>
+15 For you did not receive a spirit of slavery to fall back into fear, but you have received a spirit of adoption. When we cry, “Abba![a] Father!”<BR><BR>
 * John 15:4 New Revised Standard Version (NRSV)<BR>
-* 4 Abide in me as I abide in you. Just as the branch cannot bear fruit by itself unless it abides in the vine, neither can you unless you abide in me.
+4 Abide in me as I abide in you. Just as the branch cannot bear fruit by itself unless it abides in the vine, neither can you unless you abide in me.
 
 <HR>
 External Reference Material<BR>:
