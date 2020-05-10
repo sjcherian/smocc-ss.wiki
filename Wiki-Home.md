@@ -1,5 +1,5 @@
-Welcome to the ossae-okr wiki!
-Teaching Material for Classes Are Organized as follows: <BR>
+Welcome to the OSSAE-OKR Wiki!
+Reference Material for Classes Are Organized as follows: <BR>
 * Angels<BR>
 * Class I<BR>
 * Class II<BR>
