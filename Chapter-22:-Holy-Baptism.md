@@ -73,11 +73,13 @@ I appointed you a prophet to the nations.”<BR><BR>
 4 Abide in me as I abide in you. Just as the branch cannot bear fruit by itself unless it abides in the vine, neither can you unless you abide in me.
 
 <HR>
-External Reference Material<BR>:
+External Reference Material:<BR>
 Videos:<BR>
-<a href="https://www.youtube.com/watch?v=AtdGMdsJVJI&list=PLceh7Bcyp7lyRcGtKrZndvx-rOi3dw1WI&index=2&t=0s">
-Baptism Service (Youtube)</a>
+*<a href="https://www.youtube.com/watch?v=AtdGMdsJVJI&list=PLceh7Bcyp7lyRcGtKrZndvx-rOi3dw1WI&index=2&t=0s">
+Baptism Service Blessed By HG. DR. YUHANON MAR DIASCOROS (Youtube)</a>
 
 Websites:<BR>
+*
+
 
 
