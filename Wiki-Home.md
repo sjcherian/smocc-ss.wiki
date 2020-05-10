@@ -1,6 +1,6 @@
 Welcome to the OSSAE-OKR Wiki!
 Reference Material for Classes Are Organized as follows: <BR>
-* [Angels](https://github.com/sjcherian/ossae-okr/wiki/Angels)<BR>Angels<BR>
+* [Angels](https://github.com/sjcherian/ossae-okr/wiki/Angels)<BR>
 * [Class I](https://github.com/sjcherian/ossae-okr/wiki/Class-I)<BR>
 * [Class II](https://github.com/sjcherian/ossae-okr/wiki/Class-II)<BR>
 * [Class III](https://github.com/sjcherian/ossae-okr/wiki/Class-III)<BR>
