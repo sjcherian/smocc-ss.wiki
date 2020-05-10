@@ -1,4 +1,4 @@
-Text Book Topic:<BR>
+<b>Text Book Topic:</b><BR>
 
 <b>Graces Received during Baptism:</b><BR>
 1. Rebirth<BR>
@@ -21,8 +21,8 @@ being anointed with Holy Mooron and becomes part of the Body and blood of the
 Lord through the Holy Qurbana. He is enabled to the eternal life promised by the
 Lord (John 6: 56-58).<BR>
 <BR>
-
-Service of Baptism:<BR>
+<BR>
+<b>Service of Baptism:</b><BR>
 1. Preparation for baptism<BR>
 The parents and the God father of the infant to be baptisized have to undertake
 fasting and prayers and receive the Holy Qurbana after confession. If the person to
