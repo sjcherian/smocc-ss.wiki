@@ -1,0 +1,49 @@
+Text Book Topic:<BR>
+Service of Baptism:<BR>
+1. Preparation for baptism<BR>
+The parents and the God father of the infant to be baptisized have to undertake
+fasting and prayers and receive the Holy Qurbana after confession. If the person to
+be baptisised is an adult he should be prepare for baptism by undertaking fasting
+and prayers and receive the Holy Qurbana after baptism and Holy Confession.<BR>
+2. Dedication<BR>
+The infant who is a gift of the God is dedicated in the church and this is a ritual
+existing since the time of our Lord. The idea of dedication is incorporated in the
+initial prayers of baptism service itself.<BR>
+3. Christening<BR>
+According to tradition, the baptizand is called by a Christian name.<BR>
+4. Exorcism<BR>
+Prayers to redeem the baptized from the bondage of Satan and sin are
+incorporated in to the baptism service.<BR>
+5. Proclamation of faith<BR>
+The faith in Christ is declared by the person who is receiving baptism (in the
+case of adults) or the mediator (in the case of infants). After that the congregation of
+the faithful repeats Nicean Creed.<BR>
+6. Act of sealing<BR>
+The baptizand in sealed three times on the forehead in the Name of the Holy
+Trinity; first without oil, second with the blessed oil, and third with the Holy Chrism.<BR>
+7. Washing the consecrated water<BR>
+Water is poured into the baptismal font, and after prayers and the blessing of
+water, Holy Mooron is poured into it. Then the batizand is wailed or sprinkled with
+the consecrated water, which symbolized the water in river Jordan, in which Jesus
+was baptized.<BR>
+8. Anointing with Mooron<BR>
+After getting washed in or sprinkled with the consecrated water the baptizand is
+sealed and anointed with the Holy Mooron.<BR>
+9. The administration of the Holy Qurbana<BR>
+According to our tradition, the baptisized person, (be it an adult or an infant,
+receives the Holy Qurbana immediately. The words of our Lord, ‘Abide in me, and I
+in you…’ (John 15:4) could be recalled here.<BR>
+10. Dispersal<BR>
+The service is concluded by giving advice about the grooming of the baptisized
+person. The priest prescribes the duties of the God father as well. The baptisized
+person becomes part of the Church and the brother/sister of Jesus Christ.
+
+
+External Reference Material<BR>:
+Videos:<BR>
+<a href="https://www.youtube.com/watch?v=AtdGMdsJVJI&list=PLceh7Bcyp7lyRcGtKrZndvx-rOi3dw1WI&index=2&t=0s">
+Baptism Service</a>
+
+Websites:<BR>
+
+
