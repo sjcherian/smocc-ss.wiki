@@ -8,7 +8,7 @@ Reference Material for Classes Are Organized as follows: <BR>
 * [Class V](https://github.com/sjcherian/ossae-okr/wiki/Class-V)<BR>
 * [Class VI](https://github.com/sjcherian/ossae-okr/wiki/Class-VI)<BR>
 * [Class VII](https://github.com/sjcherian/ossae-okr/wiki/Class-VII)<BR>
-* [Class VIII](https://github.com/sjcherian/ossae-okr/wiki/Class-VIII-Teaching-Reference)<BR>
+* [Class VIII](https://github.com/sjcherian/ossae-okr/wiki/Class-VIII)<BR>
 * [Class IX](https://github.com/sjcherian/ossae-okr/wiki/Class-IX)<BR>
 * [Class X](https://github.com/sjcherian/ossae-okr/wiki/Class-X)<BR>
 * [Class XI](https://github.com/sjcherian/ossae-okr/wiki/Class-XI)<BR>
