@@ -1,11 +1,12 @@
 Place Holder: 
 
 <b>Text Book Topic:</b><BR>
-[Please Fill]
+*[Please Fill]
+<BR><BR>
 <b>Bible Reference:</b><BR>
-*1[Please Fill]
-*2[Please Fill]
-*3[Please Fill]
+*1[Please Fill]<BR>
+*2[Please Fill]<BR>
+*3[Please Fill]<BR>
 
 <b>External Reference Material:</B><BR>
 Videos:<BR>
@@ -14,8 +15,8 @@ Videos:<BR>
 <BR?
 
 <b>Websites:</b><BR>
-*[Please Fill]
-*[Please Fill]
+*[Please Fill]<BR>
+*[Please Fill]<BR>
 <BR><BR>
 <b>Activities:</b><BR>
 *[Please Fill]<BR>
