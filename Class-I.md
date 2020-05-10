@@ -1,29 +1,30 @@
-Place Holder: 
-
-<b>Text Book Topic:</b><BR>
-*[Please Fill]
-<BR><BR>
-<b>Bible Reference:</b><BR>
-*1[Please Fill]<BR>
-*2[Please Fill]<BR>
-*3[Please Fill]<BR>
-
-<b>External Reference Material:</B><BR>
-Videos:<BR>
-* 1[Please Fill]
-<BR>
-<BR?
-
-<b>Websites:</b><BR>
-*[Please Fill]<BR>
-*[Please Fill]<BR>
-<BR><BR>
-<b>Activities:</b><BR>
-*[Please Fill]<BR>
-*[Please Fill]<BR>
-
-<b>Important Topics:</b><BR>
-*[Please Fill]<BR>
-*[Please Fill]<BR>
-*[Please Fill]<BR>
-*[Please Fill]<BR>
+Chapter 1:<BR>
+Chapter 2:<BR>
+Chapter 3:<BR>
+Chapter 4:<BR>
+Chapter 5:<BR>
+Chapter 6:<BR>
+Chapter 7:<BR>
+Chapter 8:<BR>
+Chapter 9:<BR>
+Chapter 10:<BR>
+Chapter 11:<BR>
+Chapter 12:<BR>
+Chapter 13:<BR>
+Chapter 14:<BR>
+Chapter 15:<BR>
+Chapter 16:<BR>
+Chapter 17:<BR>
+Chapter 18:<BR>
+Chapter 19:<BR>
+Chapter 20:<BR>
+Chapter 21:<BR>
+Chapter 22:<BR>
+Chapter 23:<BR>
+Chapter 24:<BR>
+Chapter 25:<BR>
+Chapter 26:<BR>
+Chapter 27:<BR>
+Chapter 28:<BR>
+Chapter 29:<BR>
+Chapter 30:<BR>
