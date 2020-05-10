@@ -1,4 +1,8 @@
 <b>Text Book Topic:</b><BR>
+According to Canon Law, male infants are baptized after 40 days and female infants are baptized after 56 days.
+The sacraments which we receive along with baptism are the Holy Mooron (anointing oil)
+and the Holy Qurbana. 
+Here, we are going to learn the different aspects of Holy Baptism in detail.
 
 <b>Graces Received during Baptism:</b><BR>
 1. Rebirth<BR>
@@ -63,12 +67,17 @@ person becomes part of the Church and the brother/sister of Jesus Christ.
 
 <BR>
 <B>Bible Reference:</b><BR>
+
 * Jeremiah 1:5 New Revised Standard Version (NRSV)<BR>
 5 “Before I formed you in the womb I knew you,
 and before you were born I consecrated you;
 I appointed you a prophet to the nations.”<BR><BR>
+*Matthew 28:19 New Revised Standard Version (NRSV)<BR>
+19 Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, <BR><BR>
 * Romans 8:15 New Revised Standard Version (NRSV)<BR>
 15 For you did not receive a spirit of slavery to fall back into fear, but you have received a spirit of adoption. When we cry, “Abba![a] Father!”<BR><BR>
+* John 6:56-59New Revised Standard Version (NRSV)<BR>
+56 Those who eat my flesh and drink my blood abide in me, and I in them. 57 Just as the living Father sent me, and I live because of the Father, so whoever eats me will live because of me. 58 This is the bread that came down from heaven, not like that which your ancestors ate, and they died. But the one who eats this bread will live forever.”
 * John 15:4 New Revised Standard Version (NRSV)<BR>
 4 Abide in me as I abide in you. Just as the branch cannot bear fruit by itself unless it abides in the vine, neither can you unless you abide in me.
 
@@ -84,13 +93,14 @@ Websites:<BR>
 
 <BR>
 Activities:<BR>
-*Find out the name of the Priest or Bishop that blessed your baptism
+*Find out the name of the Priest or Bishop that blessed your baptism, The Church where it was conducted, Your God Father and who all were present
 *Find the date of your baptism and calculate how many days old were you when you were baptized
 
 <BR>
 Important Topics:<BR>
 1. What are the graces received during Holy Baptism ?
 1. What is the first Sacrament we receive ?
+1. What other sacraments do we receive during Holy Baptism ? 
 1. What sacraments can we receive many times Vs only once ?
 1. What are the steps in the Sacrament of Holy Baptism ?
 
