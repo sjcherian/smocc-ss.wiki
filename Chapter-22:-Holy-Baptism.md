@@ -78,8 +78,19 @@ Videos:<BR>
 *<a href="https://www.youtube.com/watch?v=AtdGMdsJVJI&list=PLceh7Bcyp7lyRcGtKrZndvx-rOi3dw1WI&index=2&t=0s">
 Baptism Service Blessed By HG. DR. YUHANON MAR DIASCOROS (Youtube)</a>
 
+<BR>
 Websites:<BR>
 *
 
+<BR>
+Activities:<BR>
+*Find out the name of the Priest or Bishop that blessed your baptism
+*Find the date of your baptism and calculate how many days old were you when you were baptized
 
+<BR>
+Important Topics:<BR>
+1. What are the graces received during Holy Baptism ?
+1. What is the first Sacrament we receive ?
+1. What sacraments can we receive many times Vs only once ?
+1. What are the steps in the Sacrament of Holy Baptism ?
 
