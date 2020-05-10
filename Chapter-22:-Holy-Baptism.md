@@ -64,7 +64,7 @@ person becomes part of the Church and the brother/sister of Jesus Christ.
 External Reference Material<BR>:
 Videos:<BR>
 <a href="https://www.youtube.com/watch?v=AtdGMdsJVJI&list=PLceh7Bcyp7lyRcGtKrZndvx-rOi3dw1WI&index=2&t=0s">
-Baptism Service</a>
+Baptism Service (Youtube)</a>
 
 Websites:<BR>
 
