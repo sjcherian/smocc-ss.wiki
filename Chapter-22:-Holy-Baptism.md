@@ -2,6 +2,15 @@
 According to Canon Law, male infants are baptized after 40 days and female infants are baptized after 56 days.
 The sacraments which we receive along with baptism are the Holy Mooron (anointing oil)
 and the Holy Qurbana. 
+(7 Sacraments:<BR>
+1) Baptism, <BR>
+2) Holy Qurbana, <BR>
+3) Confession, <BR>
+4) Chrismation, <BR>
+5) Priesthood (Ordination), <BR>
+6) Matrimony and <BR>
+7) Anointing the sick <BR>
+Five are intended for all the faithful, and other two, priesthood and matrimony, are only for those who want to have them.)<BR>
 Here, we are going to learn the different aspects of Holy Baptism in detail.
 
 <b>Graces Received during Baptism:</b><BR>
