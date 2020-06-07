@@ -62,11 +62,11 @@ I am writing to you, young people,<br>
 
 **External Reference Material:**<br>
 **Videos:**<br>
-To Do
-<br>
+*<a href="https://www.youtube.com/watch?v=AtdGMdsJVJI&list=PLceh7Bcyp7lyRcGtKrZndvx-rOi3dw1WI&index=2&t=0s">
+Baptism Service Blessed By HG. DR. YUHANON MAR DIASCOROS (Youtube)</a>
+<BR><BR>
 Websites:<br>
-*[Please Fill]<br>
-*[Please Fill]<br>
+*[TMOSC FAQs ](http://tmoscweb.appspot.com/FAQs.html)<br>
 
 
 Activities:<br>
@@ -109,5 +109,5 @@ Eph 2:8]
 *[Tradition of early church]
 *[Infants are blessed to receive faith and grace of the Holy Spirit]
 *[Proof for Baptism of infants in the Bible]
-*[Please Fill]
+
 
