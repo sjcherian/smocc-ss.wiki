@@ -96,7 +96,7 @@ Videos:<BR>
 Baptism Service Blessed By HG. DR. YUHANON MAR DIASCOROS (Youtube)</a>
 <BR><BR>
 Websites:<BR>
-*To Be added
+*[TMOSC FAQs ](http://tmoscweb.appspot.com/FAQs.html)
 <BR><BR>
 <b>Activities:</b><BR>
 *Find your Christian Name given/used at Baptism
