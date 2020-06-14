@@ -1,1 +1,1 @@
-[Home](https://github.com/sjcherian/ossae-okr/wiki)
+[Home](https://github.com/sjcherian/smocc-ss/wiki)
