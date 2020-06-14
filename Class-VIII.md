@@ -21,10 +21,10 @@ Chapter 18:<BR>
 Chapter 19:<BR>
 Chapter 20:[Prototypes of the Holy Qurbana in the Old Testament]<BR>
 Chapter 21:<BR>
-Chapter 22:[Holy Baptism](https://github.com/sjcherian/ossae-okr/wiki/Class-VIII-Chapter-22:-Holy-Baptism)<BR>
-Chapter 23:[Baptism of Infants](https://github.com/sjcherian/ossae-okr/wiki/Class-VIII-Chapter-23:-Infant-Baptism)<BR>
+Chapter 22:[Holy Baptism](https://github.com/sjcherian/smocc-ss/wiki/Class-VIII-Chapter-22:-Holy-Baptism)<BR>
+Chapter 23:[Baptism of Infants](https://github.com/sjcherian/smocc-ss/wiki/Class-VIII-Chapter-23:-Infant-Baptism)<BR>
 Chapter 24:<BR>
-Chapter 25:[St. Gregarious of Nazianzus](https://github.com/sjcherian/ossae-okr/wiki/Class-VIII-Chapter-25-St.-Gregarious-of-Nazianzus)<BR>
+Chapter 25:[St. Gregarious of Nazianzus](https://github.com/sjcherian/smocc-ss/wiki/Class-VIII-Chapter-25-St.-Gregarious-of-Nazianzus)<BR>
 Chapter 26:<BR>
 Chapter 27:<BR>
 Chapter 28:<BR>
