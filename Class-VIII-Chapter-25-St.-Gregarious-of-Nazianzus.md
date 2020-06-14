@@ -89,8 +89,4 @@ A: Theosis or the transformative process to make divine like God.
 *Ans: Theologos or Theologian.
 *Important Q: Write about the life of St. Gregory of Nazianzus.
 A: This chapter to be covered as the answer. 
-[Please Fill]<BR>
-*[Please Fill]<BR>
-*[Please Fill]<BR>
-*[Please Fill]<BR>
 
