@@ -12,6 +12,7 @@ Videos:<BR>
 *[The Capadocian Fathers](https://www.5minutesinchurchhistory.com/the-three-cappadocians/)
 [What's So 'Great' about St. Basil?" with Matthew Leonard and Mike Aquilina.](https://www.youtube.com/watch?v=436IQC2sbyQ)
 *[Mike Aquilina & Matthew Leonard discuss Gregory of Nazianzus"](https://youtu.be/7jH14WUW8Ok)<BR>
+*[GREGORY NAZIANZEN'S FIRST INVECTIVE AGAINST JULIAN THE EMPEROR.](http://www.tertullian.org/fathers/gregory_nazianzen_2_oration4.htm)
 *[Please Fill]<BR>
 
 <BR>
