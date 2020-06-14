@@ -73,20 +73,25 @@ Videos:<BR>
 <b>Websites:</b><BR>
 *To Do<BR>
 <BR><BR>
+
 <b>Activities:</b><BR>
-*To Do<BR>
+*Read the biography of St. Gregory. Collect information from the scholars and
+note down them.<BR>
+*Discuss the ascetic life and theological acumen of the Cappadocian Fathers, in
+the class. A common discussion incorporating the students of higher classes may
+also be conducted under the guidance of the vicar.<BR><BR>
 
 <b>Important Topics:</b><BR>
-*Q:Who were the Cappadocian Fathers ?
-Ans:St. Basil the Great, his younger brother Gregory of Nyssa  and St. Gregory of Nazianzus was the friend of these two Holy Fathers and third among the 'Cappodocian' Fathers. <BR><BR>
+*Q:Who were the Cappadocian Fathers ?<BR>
+Ans:St. Basil the Great, his younger brother Gregory of Nyssa  and St. Gregory of Nazianzus was the friend of these two Holy Fathers and third among the 'Cappodocian' Fathers. <BR>
 *Q:What is Cappadocia called now? <BR>
 Ans: Turkey <BR>
-*Q: What did St. Gregory teach about ?
-A:He taught about the Trinity , unity of the Godhead and humanity of Christ.
+*Q: What did St. Gregory teach about ?<BR>
+A:He taught about the Trinity , unity of the Godhead and humanity of Christ.<BR>
 *Q: What Major topic did St. Gregory teach?
 A: Theosis or the transformative process to make divine like God.
 *Q: What was St. Gregory called ?<BR>
-*Ans: Theologos or Theologian.
-*Important Q: Write about the life of St. Gregory of Nazianzus.
-A: This chapter to be covered as the answer. 
+*Ans: Theologos or Theologian.<BR>
+*Important Q: Write about the life of St. Gregory of Nazianzus.<BR>
+A: This chapter to be covered as the answer. <BR>
 
