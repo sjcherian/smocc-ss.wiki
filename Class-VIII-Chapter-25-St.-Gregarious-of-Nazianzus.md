@@ -1,6 +1,36 @@
 
 <b>Text Book Topic:</b><BR>
-*[Please Fill]
+***Birth and Early Life**<BR>
+Gregory was born to wealthy parents in Arianzus, near Nazianzus, in A.D. 330.
+His mother who was an ardent believer converted his father to Christianity. Later he
+was ordained as bishop of Nazianzus in A.D. 372. In the epistle to Timothy, St. Paul
+clarifies that the bishop must be husband of one wife (1 Timothy 3:1-2). In the early
+centuries it was not necessary for the bishops to remain unmarried. Gregory, after his
+primary education went to Alexandria and later to Athens for higher studies. On the
+way to Athens his ship encountered a violent storm, and the terrified Gregory prayed
+to Christ that if He would deliver him, he would dedicate his life to His service. On
+his survival, he concentrated on the service of the Church. He became proficient in
+Rhetoric and Philosophy.
+<BR><BR>
+It was at Athens that he got acquainted with Basil and their friendship lasted
+throughout life. Julian, who became Emperor later, was also their fellow student. In
+A. D. 361 Gregory returned to Nazianzus and was ordained a preist by his father.
+Though his father wanted him to be active in parish ministry, young Gregory wished
+to lead a solitary life. Subsequently Gregory joined the monastery of St. Basil.
+The opposition of Emperor Julian to Christianity provoked Gregory to compose
+the book,'Invectives Against Julian' in which he asserts that Christianity will overcome unjust rulers like Julian through love and patience. It was in this context that he explained the theory of **'Theosis'** which became a major element in Orthodox spirituality. <BR><BR>
+He was ordained Bishop of Sasima in A. D. 372 by St. Basil. Though Gregory
+was unwilling, he was lovingly compelled by his father and St. Basil to accept the
+bishopric. He presided over the Council of Constantinople partly and played a pivotal
+role in formulating the third paragraph of the Creed. He served also as the bishop of
+Constantinople for sometime. He, as a defender of faith, was subjected to physical
+torture by the enemies. As he found it difficult to carry out his duties as bishop of
+Constantinople he returned to Sasima and later retired from active service in A. D.
+383. After enjoying six peaceful years in retirement, he passed away on January 25 in
+A. D. 390.<BR><BR>
+This teachings about the Holy Trinity, the procession of the Holy Spirit, eternity
+etc. are famous. In consideration to his contributions to theology, the Synod of
+Chalcedon held in A. D. 451 designated him **'Theologos'** or theologian.
 
 
 <BR><BR>
@@ -16,8 +46,8 @@ Videos:<BR>
 *[The Capadocian Fathers](https://www.5minutesinchurchhistory.com/the-three-cappadocians/)
 [What's So 'Great' about St. Basil?" with Matthew Leonard and Mike Aquilina.](https://www.youtube.com/watch?v=436IQC2sbyQ)
 *[Mike Aquilina & Matthew Leonard discuss Gregory of Nazianzus"](https://youtu.be/7jH14WUW8Ok)<BR>
-*[GREGORY NAZIANZEN'S FIRST INVECTIVE AGAINST JULIAN THE EMPEROR.](http://www.tertullian.org/fathers/gregory_nazianzen_2_oration4.htm)<BR>
-*[Please Fill]<BR>
+*[First Invective Against Julian](http://www.tertullian.org/fathers/gregory_nazianzen_2_oration4.htm)<BR>
+*[Second Invective Against Julian](http://www.tertullian.org/fathers/gregory_nazianzen_3_oration5.htm)<BR>
 
 <BR>
 <b>Websites:</b><BR>
