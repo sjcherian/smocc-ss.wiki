@@ -1,4 +1,4 @@
-Welcome to the OSSAE-OKR Wiki!
+Welcome to the SMOCC-SS Wiki!
 Reference Material for Classes Are Organized as follows: <BR>
 * [Angels](https://github.com/sjcherian/smocc-ss/wiki/Angels)<BR>
 * [Class I](https://github.com/sjcherian/smocc-ss/wiki/Class-I)<BR>
