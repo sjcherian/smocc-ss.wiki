@@ -1,5 +1,26 @@
 
 <b>Text Book Topic:</b><BR>
+**Introduction**
+Children, Have you heard about 'Cappadocia' Fathers? You have learned about
+two of them in lower classes (the children are supposed to say about St. Basil the
+Great and his younger brother Gregory of Nyssa and you get further information
+from the teacher). St. Gregory of Nazianzus was the friend of these two Holy Fathers
+and third among the 'Cappodocia' Fathers. He was also born in Cappadocia. The
+three Fathers were contemporaries and close to each other. They were great scholars
+and fought against the enemies of the Church. 'Nyssa' and 'Nazianzus' were the places
+where they were bishops and hence they were called after these places. Here, we are
+going to study about the third among the 'Cappadocia' Fathers, St. Gregory of
+Nazianzus.<BR><BR>
+'In the beginning was the Word, and the Word was with God, and the Word was
+God. In the beginning was the Word, and the Word was with God, and the Word
+was God' (John 1:1). St. John, who taught this truth for the first time was called as
+theologian by the Eastern Churches. Similarly, the Eastern Churches consider St.
+Gregory of Nazianzus also as a great theologian. It was his contribution towards the
+study of Trinity, especially his teaching regarding the unity of Godhead and humanity
+in Christ are considered very important. In order to have comprehensive knowledge
+about the Cappadocian Fathers one has to know about St. Gregory of Nazianzus
+also. His theological treatises, letters, poems and speeches on special occasions shed
+more light on his holiness and theological acumen.<BR><BR>
 ***Birth and Early Life**<BR>
 Gregory was born to wealthy parents in Arianzus, near Nazianzus, in A.D. 330.
 His mother who was an ardent believer converted his father to Christianity. Later he
@@ -17,8 +38,7 @@ throughout life. Julian, who became Emperor later, was also their fellow student
 A. D. 361 Gregory returned to Nazianzus and was ordained a preist by his father.
 Though his father wanted him to be active in parish ministry, young Gregory wished
 to lead a solitary life. Subsequently Gregory joined the monastery of St. Basil.
-The opposition of Emperor Julian to Christianity provoked Gregory to compose
-the book,'Invectives Against Julian' in which he asserts that Christianity will overcome unjust rulers like Julian through love and patience. It was in this context that he explained the theory of **'Theosis'** which became a major element in Orthodox spirituality. <BR><BR>
+The opposition of Emperor Julian to Christianity provoked Gregory to compose the book,'**Invectives Against Julian**' in which he asserts that Christianity will overcome unjust rulers like Julian through love and patience. It was in this context that he explained the theory of **'Theosis'** which became a major element in Orthodox spirituality. <BR><BR>
 He was ordained Bishop of Sasima in A. D. 372 by St. Basil. Though Gregory
 was unwilling, he was lovingly compelled by his father and St. Basil to accept the
 bishopric. He presided over the Council of Constantinople partly and played a pivotal
@@ -51,12 +71,10 @@ Videos:<BR>
 
 <BR>
 <b>Websites:</b><BR>
-*[Please Fill]<BR>
-*[Please Fill]<BR>
+*To Do<BR>
 <BR><BR>
 <b>Activities:</b><BR>
-*[Please Fill]<BR>
-*[Please Fill]<BR>
+*To Do<BR>
 
 <b>Important Topics:</b><BR>
 *Q:Who were the Cappadocian Fathers ?
@@ -69,7 +87,9 @@ A:He taught about the Trinity , unity of the Godhead and humanity of Christ.
 A: Theosis or the transformative process to make divine like God.
 *Q: What was St. Gregory called ?<BR>
 *Ans: Theologos or Theologian.
-*[Please Fill]<BR>
+*Important Q: Write about the life of St. Gregory of Nazianzus.
+A: This chapter to be covered as the answer. 
+[Please Fill]<BR>
 *[Please Fill]<BR>
 *[Please Fill]<BR>
 *[Please Fill]<BR>
