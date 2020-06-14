@@ -1,7 +1,7 @@
 
 <b>Text Book Topic:</b><BR>
 **Introduction**
-Children, Have you heard about 'Cappadocia' Fathers? You have learned about
+Children, Have you heard about **'Cappadocian' Fathers**? You have learned about
 two of them in lower classes (the children are supposed to say about St. Basil the
 Great and his younger brother Gregory of Nyssa and you get further information
 from the teacher). St. Gregory of Nazianzus was the friend of these two Holy Fathers
