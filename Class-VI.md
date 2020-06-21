@@ -3,7 +3,7 @@ Chapter 2:<BR>
 Chapter 3:<BR>
 Chapter 4:<BR>
 Chapter 5:<BR>
-Chapter 6:<BR>
+Chapter 6:<BR>[Ten Commandments](https://github.com/sjcherian/smocc-ss/wiki/Class-VI-Chapter-6-The-Ten-Commandments)
 Chapter 7:<BR>
 Chapter 8:<BR>
 Chapter 9:<BR>
