@@ -19,14 +19,14 @@ Since the title 'Dionysious' was already given to the VI Marthoma, Joseph Ramban
 
 <b>External Reference Material:</B><BR>
 Videos:<BR>
-* [Youtube Documentary](https://www.youtube.com/watch?v=lcKjxld_oqY) <BR>
+[Youtube Documentary](https://www.youtube.com/watch?v=lcKjxld_oqY) <BR>
 *[Please Fill]<BR>
 <BR>
 <b>Websites:</b><BR>
-* [Wikipedia : Pulikottil Dionysius II](https://en.wikipedia.org/wiki/Pulikkottil_Dionysius_II) <BR>
-* [Biography & Photos](https://web.archive.org/web/20090710035249/http://www.syrianchurch.org/bio/Pulikottil_I.htm) <BR>
-* [Kottayam Orthodox Theological Seminary](https://en.wikipedia.org/wiki/Orthodox_Theological_Seminary,_Kottayam) <BR>
-* [Kottayam Old Seminary](http://www.ots.edu.in/4135/547/the-seminary/history/detailed-history) <BR>
+[Wikipedia : Pulikottil Dionysius II](https://en.wikipedia.org/wiki/Pulikkottil_Dionysius_II) <BR>
+[Biography & Photos](https://web.archive.org/web/20090710035249/http://www.syrianchurch.org/bio/Pulikottil_I.htm) <BR>
+[Kottayam Orthodox Theological Seminary](https://en.wikipedia.org/wiki/Orthodox_Theological_Seminary,_Kottayam) <BR>
+[Kottayam Old Seminary](http://www.ots.edu.in/4135/547/the-seminary/history/detailed-history) <BR>
 <BR><BR>
 <b>Books:</b><BR>
 * Encyclopedia of the Malankara Church, Picture of Pulikkottil Joseph  Mar Dionysius II, 
