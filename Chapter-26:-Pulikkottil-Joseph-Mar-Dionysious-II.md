@@ -39,12 +39,10 @@ Videos:<BR>
 <BR><BR>
 <b>Activities:</b><BR>
 * See the [Map of locations mentioned in the chapter](https://www.google.com/maps/d/drive?state=%7B%22ids%22%3A%5B%221_s11JolXCSgT7YnWmJTgFQ379BdyDkrz%22%5D%2C%22action%22%3A%22open%22%2C%22userId%22%3A%22111058705515299244235%22%7D&usp=sharing)<BR>
-*[Please Fill]<BR>
-
+<BR>
 <b>Important Topics:</b><BR>
 Q: What does Ramban mean ? A: Monk Priest<BR>
 Q: What does Malpan mean ? A: Teacher Priest<BR>
-Q: What does Vasthusastra mean ? A: Architecture>BR>
-Q: What is the title given to Pulikkotol Thirumeni ? "Sabha Jyothis " which mean (The light of the Church) <BR>
-*[Please Fill]<BR>
-*[Please Fill]<BR>
+Q: What does Vasthusastra mean ? A: Architecture<BR>
+Q: What is the title given to Pulikkotil Thirumeni ? "Sabha Jyothis " which mean (The light of the Church) <BR>
+Q: What were the key contributions of the Pulikkotil thirumeni towards Christianity in India ? <BR>
