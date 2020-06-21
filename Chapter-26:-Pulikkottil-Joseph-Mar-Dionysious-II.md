@@ -23,8 +23,9 @@ Videos:<BR>
 *[Please Fill]<BR>
 <BR>
 <b>Websites:</b><BR>
-*[Please Fill]<BR>
-*[Please Fill]<BR>
+*[Wikipedia : Pulikottil Dionysius II](https://en.wikipedia.org/wiki/Pulikkottil_Dionysius_II)<BR>
+*[Biography & Photos](https://web.archive.org/web/20090710035249/http://www.syrianchurch.org/bio/Pulikottil_I.htm)<BR>
+* [Kottayam Orthodox Theological Seminary](https://en.wikipedia.org/wiki/Orthodox_Theological_Seminary,_Kottayam)
 <BR><BR>
 <b>Books:</b><BR>
 * Encyclopedia of the Malankara Church, Picture of Pulikkottil Joseph  Mar Dionysius II, 
