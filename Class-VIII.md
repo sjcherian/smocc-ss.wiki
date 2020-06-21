@@ -19,13 +19,13 @@ Chapter 16:<BR>
 Chapter 17:<BR>
 Chapter 18:<BR>
 Chapter 19:<BR>
-Chapter 20:[Prototypes of the Holy Qurbana in the Old Testament]<BR>
+Chapter 20:[ Prototypes of the Holy Qurbana in the Old Testament]<BR>
 Chapter 21:<BR>
-Chapter 22:[Holy Baptism](https://github.com/sjcherian/smocc-ss/wiki/Class-VIII-Chapter-22:-Holy-Baptism)<BR>
-Chapter 23:[Baptism of Infants](https://github.com/sjcherian/smocc-ss/wiki/Class-VIII-Chapter-23:-Infant-Baptism)<BR>
+Chapter 22:[ Holy Baptism](https://github.com/sjcherian/smocc-ss/wiki/Class-VIII-Chapter-22:-Holy-Baptism)<BR>
+Chapter 23:[ Baptism of Infants](https://github.com/sjcherian/smocc-ss/wiki/Class-VIII-Chapter-23:-Infant-Baptism)<BR>
 Chapter 24:<BR>
-Chapter 25:[St. Gregarious of Nazianzus](https://github.com/sjcherian/smocc-ss/wiki/Class-VIII-Chapter-25-St.-Gregarious-of-Nazianzus)<BR>
-Chapter 26:<BR>
+Chapter 25:[ St. Gregarious of Nazianzus](https://github.com/sjcherian/smocc-ss/wiki/Class-VIII-Chapter-25-St.-Gregarious-of-Nazianzus)<BR>
+Chapter 26:[ Pulikkottil Joseph Mar Dionysious II ](https://github.com/sjcherian/smocc-ss/wiki/Chapter-26:-Pulikkottil-Joseph-Mar-Dionysious-II) <BR>
 Chapter 27:<BR>
 Chapter 28:<BR>
 Chapter 29:<BR>
