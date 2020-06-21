@@ -1,7 +1,7 @@
 <b>Pulikkottil Joseph Mar Dionysious II:</b><BR>
 Do you know where our priests have their theological education? They study  either in the [Old Seminary Orthodox Theological Seminary Kottyam](https://en.wikipedia.org/wiki/Orthodox_Theological_Seminary,_Kottayam) or in the [St. Thomas Orthodox Theological Seminary, Nagpur](https://stots.in/). Do you know who established the Old Seminary? It was established by Pulikkottil Joseph Mar Dionysious II, about whom we are going to learn today.  
 <BR>
-There are some places in Kerala which have a concentration of Syrian Christians  population. Kunnamkulam is one among such places. (Our present Catholicos, [Mar Baselios Marthoma Paulose II](https://en.wikipedia.org/wiki/Paulose_II_(Indian_Orthodox_Church)) is also is a native of the same area). <BR>
+There are some places in Kerala which have a concentration of Syrian Christians  population. [Kunnamkulam](https://www.google.com/maps/place/Kunnamkulam,+Kerala/@10.653239,76.0592676,15z/data=!3m1!4b1!4m5!3m4!1s0x3ba79544d84d21fd:0xc039d49d95c7ae39!8m2!3d10.6507741!4d76.0693806) is one among such places. (Our present Catholicos, [Mar Baselios Marthoma Paulose II](https://en.wikipedia.org/wiki/Paulose_II_(Indian_Orthodox_Church)) is also is a native of the same area). <BR>
 He was born in the Pulikkottil family in Kunnamkulam on 25th November, 1740. His parents were  Chummar and Eliyamma and his Christian name was **Ittoop (or Joseph)**. Even though his native parish was Arthat he maintained close relation with the vicar and the church in Pazhanji which was the parish of his mother. He learned Syriac language, arithmetic and Vasthusastra from there and led a deep spiritual life. In due course he was ordained as deacon and later as priest. In the meantime, he started a Malpan school at the Chiralayam church in Kunnamkulam and started to teach candidates  for priesthood. He came to be known as 'Ittoop Malpan.'  The invasion of [Tippu Sultan](https://en.wikipedia.org/wiki/Tipu_Sultan) to Kerala was a calamity occurred during the  period. The Mysore army forcefully converted native people to Islam and murdered many. Many churches and seminaries which belonged to Christians were destroyed. The faithful were scattered to various places and it was Ittoop Malpan who motivated the Syrian Christians to remain firm in their faith. The know how the Malpan had in [Vasthusastra](https://en.wikipedia.org/wiki/Vastu_shastra) made it possible for the renovation of the destroyed churches, including the church at Arthat which was gutted by fire.  
 <BR>
 **The great and historical contribution of Joseph Mar Dionysius I**  <BR>
@@ -30,8 +30,8 @@ Videos:<BR>
 <BR><BR>
 <b>Books:</b><BR>
 * Encyclopedia of the Malankara Church, Picture of Pulikkottil Joseph  Mar Dionysius II, 
-* 'Fathers in Malankara Church' (Malankarasabha Pithakkanmar), by Samuel Chandanappally  
-* 'Departed Father' (Kalam Cheytha Achan) by father P.M. Joseph, 
+* Fathers in Malankara Church (Malankarasabha Pithakkanmar), by Samuel Chandanappally  
+* Departed Father (Kalam Cheytha Achan) by father P.M. Joseph, 
 * The Holy Bible, 
 * The book of Holy Qurbana and 
 * The book of common prayer.  
