@@ -17,7 +17,7 @@ Since the title 'Dionysious' was already given to the VI Marthoma, Joseph Ramban
 
 **External Reference Material:** <BR>
 **Videos:**<BR>
-[Youtube Documentary](https://www.youtube.com/watch?v=lcKjxld_oqY) <BR>
+* [Youtube Documentary](https://www.youtube.com/watch?v=lcKjxld_oqY) <BR>
 <BR>
 <BR>
 **Websites:**<BR>
@@ -38,10 +38,10 @@ Since the title 'Dionysious' was already given to the VI Marthoma, Joseph Ramban
 * See the [Map of locations mentioned in the chapter](https://www.google.com/maps/d/drive?state=%7B%22ids%22%3A%5B%221_s11JolXCSgT7YnWmJTgFQ379BdyDkrz%22%5D%2C%22action%22%3A%22open%22%2C%22userId%22%3A%22111058705515299244235%22%7D&usp=sharing)<BR>
 <BR>
 <b>Important Questions/Topics:</b><BR>
-Q:What was the original name of the Pulikkottil Thirumeni ? A: Itoop / Joseph<BR>
-Q: What does Ramban mean ? A: Monk Priest<BR>
-Q: What does Malpan mean ? A: Teacher Priest<BR>
-Q: What does Vasthusastra mean ? A: Architecture<BR>
-Q: Who helped him with translating the Scriptures into Malayalam ? A: Phillipose Ramban of Kayamkulam <BR>
-Q: What is the title given to Pulikkotil Thirumeni ? "Sabha Jyothis " which mean (The light of the Church) <BR>
-Q: What were the key contributions of the Pulikkotil thirumeni towards Christianity in India ? <BR>
+* Q: What was the original name of the Pulikkottil Thirumeni ? A: Itoop / Joseph<BR>
+* Q: What does Ramban mean ? A: Monk Priest<BR>
+* Q: What does Malpan mean ? A: Teacher Priest<BR>
+* Q: What does Vasthusastra mean ? A: Architecture<BR>
+* Q: Who helped him with translating the Scriptures into Malayalam ? A: Phillipose Ramban of Kayamkulam <BR>
+* Q: What is the title given to Pulikkotil Thirumeni ? "Sabha Jyothis " which means (The light of the Church) <BR>
+* Q: What were the key contributions of the Pulikkotil Thirumeni towards Christianity in India ? <BR>
