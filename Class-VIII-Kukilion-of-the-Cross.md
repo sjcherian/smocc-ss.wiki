@@ -28,4 +28,6 @@ Sthoumenkalos ... kurielaison<BR>
 ### Audio Reference:
 [Kukilion of the Cross](https://www.youtube.com/watch?v=j0wuiXIFO_4) <BR><BR>
 
-**Kukilion - A verse of Psalms
+**Kukilion - A verse of Psalms<BR>
+Smote - Struck/Hit<BR>
+Foes - Enemies<BR>
