@@ -1,8 +1,6 @@
 # Hymn
 ## English:
-<table>
-<tr>
-<td>
+<BR>
 By Thee strike we all our foes - Halleluiah<BR>
 By Thy name we tread on those – who hate us<BR>
 Thou didst save us from our foes– Halleluiah<BR>
@@ -13,9 +11,7 @@ Lo, the cross hath smote the foe<BR>
 And the cross shall be a fort<BR>
 For confessors of the cross<BR>
 Stoumen kalos Kurielaison<BR><BR>
-</td><td>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/j0wuiXIFO_4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</td></tr></table>
+
 ## Malayalam:
 Vellum shathrukkale ninnal njangal-ha<BR>
 Dhewshikale methicheedum nin-naamathil<BR>
