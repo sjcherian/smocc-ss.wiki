@@ -32,8 +32,8 @@ Chapter 29:<BR>
 Chapter 30:<BR>
 <BR>
 Half Yearly Exam<BR>
-* Psalm 91<BR>
-* Psalm 121<BR>
+* [Psalm 91](https://github.com/sjcherian/smocc-ss/wiki/Class-VIII-Psalm-91)<BR>
+* [Psalm 121](https://github.com/sjcherian/smocc-ss/wiki/Class-VIII-Psalm-121)<BR>
 * Kukiliyon of the Cross<BR>
 <BR>
 <BR>
