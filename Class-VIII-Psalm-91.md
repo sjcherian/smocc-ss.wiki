@@ -37,6 +37,29 @@
 16 With long life I will satisfy them,<BR>
     and show them my salvation.<BR><BR><BR>
 
+## Malayalam
+Barekmor! Uyarappettavante maravil irukkunnavanum, Dhaivathinte nizhalil mahatwapedunnavanume!<BR>
+Barekmor! Njaan aashrayichirikkunna Dhaivam ente sharanavum, sanketha sthalavumennu
+Karthaavinekurichu nee parayuka.<BR>
+Enthennaal avan virudhathinte keniyil ninnum vyartha samsaarathil ninnum nee veendukollum.<BR>
+Avan avante thoovalukalkondu ninne rekshikkum. Avante chirakukalude keezhil nee<BR>
+marakkappedum. Avante sathyam ninte chuttum aayudhamaayirikkum.<BR>
+Nee raathriyile bhayathil ninnum pakal parakkunna asthrathilninnum iruttil sancharikkunna<BR>
+vachanathil ninnum uchayil oothunna kaattil ninnum bhayapedukayilla.<BR>
+Ninte oru bhaagathu aayirangalum ninte valathu bhaagathu pathinaayirangalum veezhum.<BR>
+Enkilum avar ninkalekku adukkukayilla. Ennaalo ninte kannukalkondu nee kanuka maathram<BR>
+cheyyum. Dushtanmarkkulla prathiphalathe nee kaanum.<BR>
+Enthennal thante vasasthalam uyarangalil ayirikunnu ente sharanamaaya karthaavu nee aakunnu.<BR>
+Dosham ninnodu adukkukayilla. Siksha ninte vaasasthalathine sameepikkukayumilla. Enthennaal<BR>
+ninte sakala vazhikalilum ninne kaakkendathinaayittu avan ninnekkurichu avante<BR>
+maalakhamaarodu kalppikkum.<BR>
+Ninte kaalil ninakku edarcha bhavikathirippaan avan thangalude bhujangalilmel ninne vahikkum.<BR>
+Sarppatheyum, analiyeyum nee chavittum. Simhatheyum perumpaampineyum nee methikkum.<BR>
+Avan enne annveshichathu kondu njaan avane rekshichu balappeduthum. Avan ente naamam<BR>
+arinjathukondu njan avane balappeduthum.<BR>
+Avan enne vilikkum. Njaan avanodu utharam parayum. Njerukkathil njaan avanodu koode irunnu<BR>
+avane bhalappeduthi bahumaanikkum. Deerkhaayussukondu njaan avane thruptipeduthum. Ente<BR>
+raksha avane njaan kaanikkukayum cheyyum.<BR><BR>
 
-Video/Audio <BR>
+## Video/Audio <BR>
 [Psalm 91](https://www.youtube.com/watch?v=4K24SXZvGBk)
