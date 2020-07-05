@@ -27,6 +27,17 @@ A Song of Ascents.<BR>
     your going out and your coming in<BR>
     from this time on and forevermore<BR><BR><BR>
 
+## Malayalam
+Njaan parvathathilekku ente kannukale uyarthum. Ente sahayakkaaran evide ninnu varum.<BR>
+Ente sahaayam aakaashavum bhoomiyum srushticha karthaavinte sannidhiyil ninnaakunnu. Avan<BR>
+ninte kaal ilakuvaan sammathikkukayilla. Ninte kaavalkaaran urakkam thoongukayumilla.<BR>
+Enthennaal israelinte kaavalkkaaran urakkam thoongunnumilla, urangunnumilla.<BR>
+Karthaavu ninte kaavalkaaranakunnu. Karthaavu thante valathu kaikondu ninakku nizhalidum.<BR>
+Pakal aathiyenkilum, raathriyil chandranenkilum ninne upadhravikkukayilla. Karthaavu sakala<BR>
+dhoshangalilninnum ninne kaathu kollum.<BR>
+Karthhavu ninte aathmaavine kaathukollum.<BR>
+Avan ninte gamanatheyum ninte aagamanatheyum ithumuthal ennekkum kaathukkollum.<BR>
+Dhaivame sthuthi ninakku yogyamaakunnu. Barekmor<BR><BR>
 
 **Video/Audio** (These are songs for easy listening only. Not to be used for exam)<BR>
 [Psalm 121 in Hebrew](https://www.youtube.com/watch?v=jRSOhT45C5M)<BR>
