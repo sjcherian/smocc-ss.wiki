@@ -92,6 +92,9 @@ A:He taught about the Trinity , unity of the Godhead and humanity of Christ.<BR>
 A: Theosis or the transformative process to make divine like God.
 *Q: What was St. Gregory called ?<BR>
 *Ans: Theologos or Theologian.<BR>
+*Q: What does Theosis mean ?<BR>
+*Ans: To make divine<BR>
+
 *Important Q: Write about the life of St. Gregory of Nazianzus.<BR>
 A: This chapter to be covered as the answer. <BR>
 
