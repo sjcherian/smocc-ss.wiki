@@ -5,7 +5,7 @@ Chapter 2:<BR>
 Chapter 3:<BR>
 Chapter 4:<BR>
 Chapter 5:<BR>
-Chapter 6:<BR>
+Chapter 6: [The Election of Mathias](https://github.com/sjcherian/smocc-ss/wiki/Class-VIII:-Chapter-6---The-Election-of-Mathias)<BR>
 Chapter 7:<BR>
 Chapter 8:<BR>
 Chapter 9:<BR>
