@@ -31,6 +31,18 @@ Videos:<BR>
 
 <b>Important Topics:</b><BR>
 * Who were the 12 apostles ? <BR>
+1. Simon (also called Peter), 
+1. his brother Andrew, 
+1. James, 
+1. John, 
+1. Philip, 
+1. Bartholomew, 
+1. Matthew, 
+1. Thomas, 
+1. James son of Alphaeus, 
+1. Simon (also called the Zealot), 
+1. Judas son of James, and 
+1. Judas Iscariot (who became a traitor).<BR>
 *[Please Fill]<BR>
 *[Please Fill]<BR>
 *[Please Fill]<BR>
